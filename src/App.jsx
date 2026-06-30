@@ -29,8 +29,8 @@ const menuItems = [
       'Spiced beef, tomato, parsley, and pomegranate molasses with a bright lemon finish.',
   },
   {
-    name: 'Riyadh Signature',
-    arabic: 'توقيع الرياض',
+    name: 'Jeddah Signature',
+    arabic: 'توقيع جدة',
     price: '32 SAR',
     image:
       'https://images.unsplash.com/photo-1600628421055-4d30de868b8f?auto=format&fit=crop&w=900&q=85',
@@ -54,6 +54,69 @@ const menuItems = [
       'https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=900&q=85',
     description:
       'Six mini man’oushe, dips, pickles, olives, and hot tea for office or family tables.',
+  },
+  {
+    name: 'Kashkaval Melt',
+    arabic: 'منقوشة قشقوان',
+    price: '26 SAR',
+    image:
+      'https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=900&q=85',
+    description:
+      'Nutty kashkaval, mozzarella, and oregano baked until crisp at the edges.',
+  },
+  {
+    name: 'Labneh Garden',
+    arabic: 'لبنة وخضار',
+    price: '22 SAR',
+    image:
+      'https://images.unsplash.com/photo-1540914124281-342587941389?auto=format&fit=crop&w=900&q=85',
+    description:
+      'Cool labneh, cucumber, mint, olives, tomato, and olive oil on warm dough.',
+  },
+  {
+    name: 'Soujouk Cheese',
+    arabic: 'سجق وجبنة',
+    price: '31 SAR',
+    image:
+      'https://images.unsplash.com/photo-1601924582970-9238bcb495d9?auto=format&fit=crop&w=900&q=85',
+    description:
+      'Spicy soujouk, melted cheese, pickled chili, and a bright parsley finish.',
+  },
+  {
+    name: 'Halloumi Honey',
+    arabic: 'حلومي وعسل',
+    price: '28 SAR',
+    image:
+      'https://images.unsplash.com/photo-1571091718767-18b5b1457add?auto=format&fit=crop&w=900&q=85',
+    description:
+      'Grilled halloumi, thyme honey, sesame, and cracked black pepper.',
+  },
+  {
+    name: 'Shakshouka Flatbread',
+    arabic: 'شكشوكة',
+    price: '30 SAR',
+    image:
+      'https://images.unsplash.com/photo-1590412200988-a436970781fa?auto=format&fit=crop&w=900&q=85',
+    description:
+      'Tomato pepper sauce, soft egg, herbs, and a smoky chili oil drizzle.',
+  },
+  {
+    name: 'Mint Lemon Cooler',
+    arabic: 'ليمون نعناع',
+    price: '14 SAR',
+    image:
+      'https://images.unsplash.com/photo-1523371683702-f9c9f00c15a9?auto=format&fit=crop&w=900&q=85',
+    description:
+      'Fresh lemon, mint, crushed ice, and a touch of cane sugar.',
+  },
+  {
+    name: 'Breakfast Duo',
+    arabic: 'ثنائي الفطور',
+    price: '44 SAR',
+    image:
+      'https://images.unsplash.com/photo-1533089860892-a7c6f0a88666?auto=format&fit=crop&w=900&q=85',
+    description:
+      'Two classic man’oushe with olives, pickles, dates, and coffee or tea.',
   },
 ]
 
@@ -106,11 +169,8 @@ function App() {
         />
         <div className="hero-overlay" />
         <div className="hero-content">
-          <p className="eyebrow">Riyadh born. Beirut spirited.</p>
+          <p className="eyebrow">Jeddah born. Beirut spirited.</p>
           <h1>
-            <span lang="ar" dir="rtl">
-              طعم لبنان لصباحات السعودية
-            </span>
             A taste of Lebanon, made for Saudi mornings
           </h1>
           <p className="hero-copy">
@@ -149,7 +209,7 @@ function App() {
           <h2>Lebanese bakery craft, tuned for a modern Saudi pace.</h2>
           <p>
             du levantine takes the everyday comfort of a Beirut bakery and gives
-            it the quiet polish of a Riyadh boutique restaurant. The dough rests
+            it the quiet polish of a Jeddah boutique restaurant. The dough rests
             overnight, zaatar is blended with olive oil until glossy, cheese is
             folded fresh, and each man’oushe lands hot enough to perfume the
             table before the first sip of coffee.
@@ -168,8 +228,8 @@ function App() {
           <h2>A breakfast ritual with city energy.</h2>
           <p>
             Warm beige plaster, olive wood, charcoal signage, brass details, and
-            soft Arabic lettering create a place that feels at home in Jeddah,
-            Riyadh, or Al Khobar while staying rooted in the Levant.
+            soft Arabic lettering create a place that feels at home in Jeddah
+            while staying rooted in the Levant.
           </p>
         </div>
         <div className="identity-tiles" aria-label="Cultural design notes">
@@ -207,8 +267,8 @@ function App() {
       <section className="visit-section" id="visit">
         <div className="visit-card">
           <p className="section-kicker">Location</p>
-          <h2>Olaya, Riyadh</h2>
-          <p>King Fahd Branch Road, near boutique offices and morning traffic.</p>
+          <h2>Al Rawdah, Jeddah</h2>
+          <p>Prince Saud Al Faisal Street, near boutique cafes and morning traffic.</p>
         </div>
         <div className="visit-card">
           <p className="section-kicker">Hours</p>

@@ -160,15 +160,6 @@
   text-wrap: balance;
 }
 
-.hero-content h1 span {
-  display: block;
-  margin-bottom: 14px;
-  color: #f4d8a3;
-  font-family: 'Amiri', Georgia, serif;
-  font-size: 0.58em;
-  font-weight: 700;
-}
-
 .hero-copy {
   width: min(620px, 100%);
   color: rgba(255, 248, 235, 0.8);
